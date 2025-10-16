@@ -7,8 +7,26 @@ __pycache__/
 *.so
 
 .vscode
-#--------------ignore folders-------------------
-data/
+#--------------ignore folders /files-------------------
+#data/
+FeatureSelection.ipynb
+
+# Ignore everything inside the data folder
+#data/*
+# But keep the folder itself
+#!data/
+# (Optional) Keep specific files if needed
+#!data/data.md
+
+# Ignore specific files inside data
+#data/secret.txt
+
+# Ignore any file starting with 'top' inside data/
+data/top*
+#data/CICIDS*
+
+
+
 
 # Distribution / packaging
 .Python
