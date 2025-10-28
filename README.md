@@ -1,14 +1,11 @@
 # Feature Selection
 
-This repository contains the code for the paper "Feature Selection via Class-wise Mean Deviation" (Ahmad et al., 2025) accepted in ICMLA 2025.
+This repository contains the code and resources for the paper "Feature Selection via Class-wise Mean Deviation" authored by Abu Fuad Ahmad, Jiefei Liu, Qixu Gong, Satyajayant Misra, and Jayashree Harikumar, accepted at the IEEE International Conference on Machine Learning and Applications (ICMLA) 2025, to be presented from December 3–5.
  
 
 ## Requirements & Setup
 To install, 
 You can run the following command:
-to clone the repository into a folder of your choice:
-
-    git clone https://github.com/FuadAhmad/FeatureSelection.git
 
 To create an environment (name : 'feature'):
 
@@ -23,24 +20,32 @@ in `requirements.txt`. To install,
 
     pip install -r requirements.txt
 
- 
+
+## Repository Structure
+
+├── data/                        # Folder for datasets (contents ignored in .gitignore)
+├── feature_selection.py         # Feature selection logic and methods
+├── models.py                    # Model definitions and training scripts
+├── utils.py                     # General utility functions
+├── utils_feature_selection.py   # Utilities specific to feature selection
+├── requirements.txt             # Python dependencies
+├── README.md                    # Project documentation
+└── .gitignore                   # Ignore rules for data and other files
+
+
 ## Runnig the Code
 
 Put the datasets in 'data/' folder. 
 Instructions for running the code are below.
 
-By default the training parameters are 
-dataset: CICIDS2017, num_feature: 40, epoch: 10.
+To get the results of table 1, run: 
 
-To run on default settings, 
+    bash table1.sh 
 
-    python3 feature_selection.py 
+Similiarly, for other tables results, for example table 5:
 
-To change the parameters, For example to train on CICIDS2019 dataset and 100 epochs, run 
-
-    python3 feature_selection.py -d=CICIDS2019 -e=100
-
-Selected top feature names will be saved in a text file in the data/ folder. 
+    bash table5.sh 
+ 
 
 
 

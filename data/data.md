@@ -1,3 +1,3 @@
 # Data
 
-This folder keeks datasets.
+This folder will contain the datasets.

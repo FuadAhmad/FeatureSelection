@@ -19,11 +19,11 @@ FeatureSelection.ipynb
 #!data/data.md
 
 # Ignore specific files inside data
-#data/secret.txt
+data/expt_res.txt
 
-# Ignore any file starting with 'top' inside data/
+# Ignore any file starting with 'top' and 'CICIDS' inside data/
 data/top*
-#data/CICIDS*
+data/CICIDS*
 
 
 
