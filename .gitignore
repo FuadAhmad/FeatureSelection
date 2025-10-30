@@ -11,13 +11,6 @@ __pycache__/
 #data/
 FeatureSelection.ipynb
 
-# Ignore everything inside the data folder
-#data/*
-# But keep the folder itself
-#!data/
-# (Optional) Keep specific files if needed
-#!data/data.md
-
 # Ignore specific files inside data
 data/expt_res.txt
 
@@ -25,7 +18,12 @@ data/expt_res.txt
 data/top*
 data/CICIDS*
 
-
+# Ignore everything inside the data folder
+#data/*
+# But keep the folder itself
+#!data/
+# (Optional) Keep specific files if needed
+#!data/data.md
 
 
 # Distribution / packaging

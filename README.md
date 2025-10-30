@@ -22,7 +22,7 @@ in `requirements.txt`. To install,
 
 
 ## Repository Structure
-
+```
 ├── data/                        # Folder for datasets (contents ignored in .gitignore)
 ├── feature_selection.py         # Feature selection logic and methods
 ├── models.py                    # Model definitions and training scripts
@@ -31,7 +31,7 @@ in `requirements.txt`. To install,
 ├── requirements.txt             # Python dependencies
 ├── README.md                    # Project documentation
 └── .gitignore                   # Ignore rules for data and other files
-
+```
 
 ## Runnig the Code
 
