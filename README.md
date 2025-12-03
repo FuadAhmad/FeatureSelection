@@ -3,9 +3,8 @@
 This repository contains the code and resources for the paper "Feature Selection via Class-wise Mean Deviation" authored by Abu Fuad Ahmad, Jiefei Liu, Qixu Gong, Satyajayant Misra, and Jayashree Harikumar, accepted at the IEEE International Conference on Machine Learning and Applications (ICMLA) 2025, to be presented from December 3–5.
  
 
-## Requirements & Setup
-To install, 
-You can run the following command:
+## 1. 🚀Environment Setting
+To run the code in this codebase, you need to set up one environment.
 
 To create an environment (name : 'feature'):
 
@@ -20,8 +19,21 @@ in `requirements.txt`. To install,
 
     pip install -r requirements.txt
 
+## 2. 🔬 Qick Start to Reproducing the Results Shown in the Paper
+You can reproduce our findings in using the simple batch scripts.
+### 2.1 Reproduce results in our paper:
+0. Put the datasets in the 'data/' folder. 
+1. To get the results of Table 1, run: 
+```
+    bash table1.sh 
+```
+Similarly, for other tables results, for example, table 5:
+```
+    bash table5.sh
+``` 
+### 2.2 Estimate running time (better configuration might use less running time)[TODO]:
 
-## Repository Structure
+## 3. Project Structure
 ```
 ├── data/                        # Folder for datasets (contents ignored in .gitignore)
 ├── feature_selection.py         # Feature selection logic and methods
@@ -33,18 +45,7 @@ in `requirements.txt`. To install,
 └── .gitignore                   # Ignore rules for data and other files
 ```
 
-## Runnig the Code
 
-Put the datasets in 'data/' folder. 
-Instructions for running the code are below.
-
-To get the results of table 1, run: 
-
-    bash table1.sh 
-
-Similiarly, for other tables results, for example table 5:
-
-    bash table5.sh 
  
 
 
