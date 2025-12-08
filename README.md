@@ -31,7 +31,9 @@ Similarly, for other tables results, for example, table 5:
 ```
     bash table5.sh
 ``` 
-### 2.2 Estimate running time (better configuration might use less running time)[TODO]:
+### 2.2 Estimate running time (better configuration might use less running time):
+Each table from 1 to 4 take approximately 4 hours.
+Table 5 and 6 takes approximately 40 minutes.
 
 ## 3. Project Structure
 ```
