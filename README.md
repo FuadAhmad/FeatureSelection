@@ -1,10 +1,17 @@
-# Feature Selection
+<h1 align="center"> Feature Selection via Class-wise Mean Deviation </h1>
 
-This repository contains the code and resources for the paper "Feature Selection via Class-wise Mean Deviation" authored by Abu Fuad Ahmad, Jiefei Liu, Qixu Gong, Satyajayant Misra, and Jayashree Harikumar, accepted and presented at the IEEE International Conference on Machine Learning and Applications (ICMLA) 2025.
- 
+<h3 align="center">
+Contributers: Abu Fuad Ahmad, Jiefei Liu, Qixu Gong, Satyajayant Misra, and Jayashree Harikumar
+</h3>
+
+<h3 align="center">
+Accepted and presented at IEEE International Conference on Machine Learning and Applications (ICMLA) 2025.
+</h3>
+
+---
 
 ## 1. 🚀Environment Setting
-To run the code in this codebase, you need to set up one environment.
+To run the code in this codebase, you need to set up one conda environment.
 
 To create an environment (name : 'feature'):
 
@@ -28,13 +35,13 @@ then put the datasets in the 'data/' folder.
 ```
     bash table1.sh 
 ```
-Similarly, for other tables results, for example, table 5:
+2.  Other tables results, for example, table 5:
 ```
     bash table5.sh
 ``` 
 ### 2.2 Estimate running time (better configuration might use less running time):
-Each table from 1 to 4 take approximately 4 hours.
-Table 5 and 6 takes approximately 40 minutes.
+- Bashes from table1.sh to table4.sh take approximately 4 hours each.
+- Bashes table5.sh and table6.sh takes approximately 40 minutes each.
 
 ## 3. Project Structure
 ```
