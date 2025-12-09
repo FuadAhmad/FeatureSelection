@@ -2,7 +2,7 @@
 
 echo "Starting calculation for Table 1 ..."
 
-#echo "Number of Feature = 40"  -e=20
+# parameter -n: number of feature to select, -t: table no.
 python3 feature_selection.py -n=76 -t=1 
 
 python3 feature_selection.py -n=60 -t=1
