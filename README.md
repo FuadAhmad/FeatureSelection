@@ -8,6 +8,10 @@ Contributers: Abu Fuad Ahmad, Jiefei Liu, Qixu Gong, Satyajayant Misra, and Jaya
 Accepted and presented at IEEE International Conference on Machine Learning and Applications (ICMLA) 2025.
 </h3>
 
+<h4 align="center">
+[Link to Paper - coming soon]
+</h4>
+
 ---
 
 ## 1. 🚀Environment Setting
@@ -56,6 +60,11 @@ then put the datasets in the 'data/' folder.
 └── .gitignore                   # Ignore rules for data and other files
 ```
 
+## 4. How to Cite
+
+If you use this work, please cite our paper:
+
+*(BibTeX entry will be available here once the paper is published in the conference proceedings)*
 
  
 
