@@ -9,7 +9,7 @@ Accepted and presented at IEEE International Conference on Machine Learning and 
 </h3>
 
 <h4 align="center">
-[Link to Paper - coming soon]
+[Link to Paper - https://ieeexplore.ieee.org/document/11471352]
 </h4>
 
 ---
@@ -64,8 +64,18 @@ then put the datasets in the 'data/' folder.
 
 If you use this work, please cite our paper:
 
-*(BibTeX entry will be available here once the paper is published in the conference proceedings)*
-
+```
+@INPROCEEDINGS{Ahmad2025ICMLA,
+  author={Ahmad, Abu Fuad and Liu, Jiefei and Gong, Qixu and Misra, Satyajayant and Harikumar, Jayashree},
+  booktitle={2025 International Conference on Machine Learning and Applications (ICMLA)}, 
+  title={Feature Selection via Class-wise Mean Deviation}, 
+  year={2025},
+  volume={},
+  number={},
+  pages={698-703},
+  keywords={Filtering;Filters;Central Processing Unit;Circuits and systems;Denial-of-service attack;Protocols;Distributed denial-of-service attack;Communication systems;Internet;Computer networks;Feature Selection;Filter Methods;Dimensionality Reduction},
+  doi={10.1109/ICMLA66185.2025.00100}}
+```
  
 
 
